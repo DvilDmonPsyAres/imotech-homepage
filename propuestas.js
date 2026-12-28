@@ -1,6 +1,66 @@
 // Páginas creadas con el skill propuesta-web. La escribe publicar.py: no la edites a mano.
 const PROPUESTAS = [
   {
+    "id": "climas-y-servicios-montoya",
+    "cliente": "Climas y Servicios Montoya",
+    "giro": "Reparación de climas en San Nicolás",
+    "imagen": "img/propuestas/climas-y-servicios-montoya.webp"
+  },
+  {
+    "id": "autoclimas-reyes",
+    "cliente": "Autoclimas Reyes",
+    "giro": "Clima automotriz en Guadalupe",
+    "imagen": "img/propuestas/autoclimas-reyes.webp"
+  },
+  {
+    "id": "podologos-88",
+    "cliente": "Podólogos 88",
+    "giro": "Podología en San Nicolás",
+    "imagen": "img/propuestas/podologos-88.webp"
+  },
+  {
+    "id": "podologa-silvia-mar-garsa",
+    "cliente": "Podóloga Silvia Mar GarSa",
+    "giro": "Podología en Monterrey",
+    "imagen": "img/propuestas/podologa-silvia-mar-garsa.webp"
+  },
+  {
+    "id": "clinica-veterinaria-mundo-mascota",
+    "cliente": "Clínica Veterinaria Mundo Mascota",
+    "giro": "Clínica veterinaria en Guadalupe",
+    "imagen": "img/propuestas/clinica-veterinaria-mundo-mascota.webp"
+  },
+  {
+    "id": "gran-veranda-salon-jardin",
+    "cliente": "Gran Veranda Salón-Jardín",
+    "giro": "Salón y jardín de eventos en Escobedo",
+    "imagen": "img/propuestas/gran-veranda-salon-jardin.webp"
+  },
+  {
+    "id": "centro-veterinario-esquivel",
+    "cliente": "Centro Veterinario Esquivel",
+    "giro": "Veterinaria 24 horas en San Nicolás",
+    "imagen": "img/propuestas/centro-veterinario-esquivel.webp"
+  },
+  {
+    "id": "manantial-spa-mirador-la-silla",
+    "cliente": "Manantial Spa Mirador La Silla",
+    "giro": "Spa en Guadalupe",
+    "imagen": "img/propuestas/manantial-spa-mirador-la-silla.webp"
+  },
+  {
+    "id": "san-nicolas-eventos",
+    "cliente": "San Nicolás Eventos",
+    "giro": "Salón de eventos en San Nicolás",
+    "imagen": "img/propuestas/san-nicolas-eventos.webp"
+  },
+  {
+    "id": "veterinaria-la-vaca-sagrada",
+    "cliente": "Veterinaria La Vaca Sagrada",
+    "giro": "Veterinaria en Escobedo",
+    "imagen": "img/propuestas/veterinaria-la-vaca-sagrada.webp"
+  },
+  {
     "id": "hospital-veterinario-medica-pet",
     "cliente": "Hospital Veterinario Médica Pet",
     "giro": "Hospital veterinario en San Nicolás",

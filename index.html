@@ -34,6 +34,7 @@
       <nav class="menu" aria-label="Principal">
         <a href="#ejemplos">Ejemplos</a>
         <a href="#agentes">Agentes IA</a>
+        <a href="#propuestas">Propuestas</a>
         <a href="#planes">Planes</a>
         <a href="#preguntas">Preguntas</a>
       </nav>
@@ -154,6 +155,20 @@
         <li><b>La construimos</b><p>Empezamos con el 50 % de anticipo. Tú revisas y pides cambios.</p></li>
         <li><b>Empiezas a vender</b><p>Tu página queda en línea y los mensajes llegan a tu WhatsApp.</p></li>
       </ol>
+    </section>
+
+    <!-- PROPUESTAS: las tarjetas salen de propuestas.js -->
+    <section class="propuestas" id="propuestas" data-invitacion="Quiero una página así"
+             data-mensaje="Hola, vi las propuestas de su página y quiero una así para mi negocio.">
+      <div class="ancho">
+        <div class="titulo">
+          <h2>Propuestas que ya puedes abrir</h2>
+          <p>Las diseñamos para negocios de Monterrey y sus alrededores. Entra y pruébalas como lo haría un cliente.</p>
+        </div>
+        <ul class="galeria" id="galeria"></ul>
+        <button class="boton boton--linea" id="ver-todas" type="button" hidden></button>
+        <p class="nota">Son propuestas de diseño, no las páginas oficiales de estos negocios. Algunos datos son de ejemplo.</p>
+      </div>
     </section>
 
     <!-- PLANES -->
@@ -334,6 +349,7 @@
   </a>
 
   <script src="datos.js"></script>
+  <script src="propuestas.js"></script>
   <script src="pagina.js"></script>
 </body>
 </html>

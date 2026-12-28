@@ -129,6 +129,39 @@
     conversar(DATOS.negocios[0]);
   }, { threshold: 0.4 }).observe(chat);
 
+  /* ---------- Propuestas publicadas ---------- */
+
+  const AL_INICIO = 6; // las más recientes; el resto aparece con el botón
+  const galeria = $("#galeria");
+  const verTodas = $("#ver-todas");
+
+  function pintarPropuestas(lista) {
+    galeria.append(...lista.map((p) => {
+      const li = document.createElement("li");
+      const a = document.createElement("a");
+      a.href = `ejemplos/${p.id}/`;
+      const foto = document.createElement("img");
+      Object.assign(foto, { src: p.imagen, width: 1200, height: 750, loading: "lazy", alt: "" });
+      const nombre = document.createElement("b");
+      nombre.textContent = p.cliente;
+      const giro = document.createElement("span");
+      giro.textContent = p.giro;
+      a.append(foto, nombre, giro);
+      li.append(a);
+      return li;
+    }));
+  }
+
+  pintarPropuestas(PROPUESTAS.slice(0, AL_INICIO));
+  verTodas.hidden = PROPUESTAS.length <= AL_INICIO;
+  verTodas.textContent = `Ver las ${PROPUESTAS.length} propuestas`;
+  verTodas.addEventListener("click", () => {
+    pintarPropuestas(PROPUESTAS.slice(AL_INICIO));
+    verTodas.hidden = true;
+    $("a", galeria.children[AL_INICIO]).focus();
+  });
+  if (!PROPUESTAS.length) $$('#propuestas, [href="#propuestas"]').forEach((el) => { el.hidden = true; });
+
   /* ---------- Mensaje final ---------- */
 
   function escribir() {

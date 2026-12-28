@@ -184,6 +184,19 @@ h3 { font-size: 1.375rem; line-height: 1.25; letter-spacing: -0.015em; }
 .pasos b { font-weight: 600; font-size: 1.125rem; }
 .pasos p { margin-top: 0.25rem; font-weight: 300; font-size: 1rem; color: var(--ciruela-suave); }
 
+/* ---------- Propuestas ---------- */
+
+.propuestas { padding-bottom: var(--aire); }
+.propuestas[hidden], .menu a[hidden], .propuestas .boton[hidden] { display: none; }
+.galeria { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.5rem 2rem; margin-top: 2.5rem; }
+.galeria a { display: block; text-decoration: none; border-radius: 18px; }
+.galeria img { width: 100%; aspect-ratio: 8 / 5; object-fit: cover; margin-bottom: 1rem; border: 6px solid var(--ciruela); border-radius: 18px; }
+.galeria b { display: block; font-size: 1.25rem; font-weight: 600; line-height: 1.3; }
+.galeria span { font-weight: 300; color: var(--ciruela-suave); }
+.propuestas .boton { margin-top: 2.5rem; }
+.propuestas .nota { margin-top: 2rem; }
+@media (hover: hover) { .galeria a:hover b { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; } .galeria a:hover img { border-color: var(--violeta); } }
+
 /* ---------- Planes ---------- */
 
 .planes { padding-block: var(--aire); background: var(--lila-claro); }
@@ -278,6 +291,9 @@ h3 { font-size: 1.375rem; line-height: 1.25; letter-spacing: -0.015em; }
   .preguntas__fila, .cierre__fila { grid-template-columns: minmax(0, 1fr); }
 }
 
+/* Con cinco opciones, el menú ya no cabe junto al logo en tabletas chicas. */
+@media (max-width: 900px) { .menu a:last-child { display: none; } }
+
 @media (max-width: 760px) {
   :root { --alto-barra: 64px; }
   .menu { display: none; }
@@ -305,6 +321,8 @@ h3 { font-size: 1.375rem; line-height: 1.25; letter-spacing: -0.015em; }
 
   .invitacion__fila { grid-template-columns: minmax(0, 1fr); }
   .pasos { grid-template-columns: 1fr; gap: 1.5rem; }
+  .galeria { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+  .propuestas .boton { width: 100%; }
   .pasos li { display: grid; grid-template-columns: 46px 1fr; column-gap: 1.125rem; }
   .pasos li::before { grid-row: 1 / 3; margin: 0; }
   .lista p { padding-right: 0; }

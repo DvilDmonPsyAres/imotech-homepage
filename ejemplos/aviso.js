@@ -3,7 +3,7 @@
 // así ningún cliente del negocio escribe por error a un número que no es el suyo.
 (() => {
   const barra = document.querySelector(".imo-aviso");
-  const { cliente, whatsapp } = barra.dataset;
+  const { imoCliente: cliente, imoWhatsapp: whatsapp } = barra.dataset;
 
   // La cabecera fija de la página queda debajo del aviso.
   const fijas = [...document.querySelectorAll("body > header")].filter((el) => getComputedStyle(el).position === "sticky");

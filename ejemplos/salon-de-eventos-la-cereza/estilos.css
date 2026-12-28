@@ -1,0 +1,138 @@
+:root {
+  color-scheme: light;
+  --cereza: #b3122e;
+  --guinda: #6d0519;
+  --hoja: #2f6b3a;
+  --hoja-oscura: #24552e;
+  --rosa: #f9d3d9;
+  --rubor: #fdebed;
+  --tinta: #3d0a16;
+  --suave: #74404a;
+  --titulo: "Shrikhand", "Cooper Black", serif;
+  --letra: "Karla", "Trebuchet MS", sans-serif;
+  --lado: max(5vw, 20px, calc((100% - 1160px) / 2));
+}
+
+* { box-sizing: border-box; min-width: 0; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+body { margin: 0; background: #fff; color: var(--tinta); font: 1.1875rem/1.5 var(--letra); overflow-x: clip; }
+h1, h2, h3, p, ul, dl, dd { margin: 0; }
+ul { padding: 0; list-style: none; }
+h1, h2, h3 { font-family: var(--titulo); font-weight: 400; text-wrap: balance; }
+h1, h2 { line-height: 1.04; }
+h2 { font-size: clamp(2.100rem, 4.200vw, 3.400rem); color: var(--cereza); }
+p, dd { text-wrap: pretty; }
+a { color: inherit; }
+address { font-style: normal; }
+:focus-visible { outline: 3px solid var(--hoja); outline-offset: 3px; }
+.iconos { position: absolute; width: 0; height: 0; }
+
+.boton {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; padding: 10px 28px;
+  border-radius: 8px 28px 8px 28px; background: var(--hoja); color: #fff; font-weight: 700; line-height: 1.15; text-decoration: none;
+}
+.boton:hover { background: var(--hoja-oscura); }
+.boton svg { flex: none; width: 24px; height: 24px; fill: currentColor; }
+.boton.claro { background: #fff; color: var(--cereza); }
+.boton.claro:hover { background: var(--rosa); }
+.boton.linea { background: none; color: var(--hoja-oscura); box-shadow: inset 0 0 0 2px var(--hoja); }
+.boton.linea:hover { background: #fff; }
+
+.cabecera { position: sticky; top: 0; z-index: 4; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 8px var(--lado); background: var(--rosa); }
+.marca { display: inline-flex; align-items: center; min-height: 48px; color: var(--cereza); font-family: var(--titulo); font-size: 1.400rem; line-height: 1; white-space: nowrap; text-decoration: none; }
+.cabecera nav { display: flex; margin-right: -14px; }
+.cabecera nav a { display: inline-flex; align-items: center; min-height: 48px; padding-inline: 14px; font-weight: 700; text-decoration: none; }
+.cabecera nav a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+
+/* Portada: dos cerezas cuelgan como lámparas y reflejan un salón de fiesta */
+.portada { background: var(--rosa); overflow: hidden; }
+.lienzo { container-type: inline-size; position: relative; max-width: 1400px; margin-inline: auto; }
+.lienzo svg:not(.boton svg) { display: block; width: 100%; height: auto; overflow: visible; }
+#escena-celular { display: none; }
+.portada-texto { position: absolute; left: 32.500%; top: 23%; bottom: 2%; width: 34%; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+h1 { color: var(--cereza); font-size: clamp(3rem, 5.900cqw, 5.100rem); }
+.portada-texto p { max-width: 20em; margin: 1.300cqw 0 1.700cqw; font-size: 1.250rem; line-height: 1.35; }
+.resenas { display: inline-flex; align-items: center; min-height: 44px; max-width: 17em; margin-top: .800cqw; font-size: 1.0625rem; line-height: 1.3; text-underline-offset: 4px; }
+.cuelga { transform-origin: 50% 0; animation: mecer 1.6s ease-in-out 2; }
+.cuelga.der { animation-delay: .18s; }
+@keyframes mecer { 25% { transform: rotate(.9deg); } 75% { transform: rotate(-.9deg); } }
+
+.paquetes { padding: clamp(56px, 7vw, 96px) var(--lado); }
+.aviso { margin-top: 14px; max-width: 46em; color: var(--suave); }
+.rama { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 38px; border-top: 9px solid var(--hoja); border-radius: 9px 9px 0 0; }
+.paquete { padding-right: clamp(20px, 3.500vw, 52px); }
+.racimo svg { display: block; width: 220px; height: 150px; }
+.paquete h3 { margin-top: 20px; font-size: clamp(1.500rem, 2.300vw, 1.850rem); line-height: 1.12; }
+.suma { margin-top: 10px; color: var(--suave); }
+.paquete ul { margin-top: 10px; }
+.paquete li { position: relative; padding: 5px 0 5px 24px; line-height: 1.4; }
+.paquete li::before { content: ""; position: absolute; left: 0; top: 13px; width: 11px; height: 11px; border-radius: 50%; background: var(--cereza); }
+.precio { margin-top: 38px; max-width: 40em; }
+
+.eventos { padding: clamp(52px, 6vw, 84px) var(--lado); background: var(--hoja); color: #fff; }
+.eventos h2 { max-width: 17em; color: var(--rosa); font-size: clamp(2.300rem, 5.200vw, 4.400rem); }
+.evento { white-space: nowrap; }
+.eventos p { margin-top: 22px; }
+
+.visita { display: grid; grid-template-columns: 1.200fr 1fr; gap: 48px clamp(36px, 7vw, 104px); align-items: start; padding: clamp(56px, 7vw, 96px) var(--lado); background: var(--rubor); }
+.visita address { display: grid; gap: 2px; margin: 22px 0 28px; }
+.visita address strong { font-size: 1.500rem; line-height: 1.25; }
+.visita h3 { font-size: 1.700rem; line-height: 1.15; }
+.visita dl { margin: 12px 0 10px; }
+.visita dl div { display: flex; justify-content: space-between; gap: 16px; padding: 9px 0; font-size: 1.250rem; }
+.visita dd { font-weight: 700; }
+.telefono { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; white-space: nowrap; text-underline-offset: 4px; }
+
+.dudas { padding: clamp(56px, 7vw, 96px) var(--lado); }
+.dudas dl { margin-top: 20px; }
+.dudas dl div { display: grid; grid-template-columns: 1fr 1.400fr; gap: 6px clamp(28px, 5vw, 72px); padding: 22px 0; }
+.dudas dl div + div { border-top: 2px solid var(--rosa); }
+.dudas dt { font-weight: 800; font-size: 1.300rem; line-height: 1.25; }
+
+/* Cierre: la cereza de la portada, vista de cerca */
+.cierre { position: relative; display: grid; grid-template-columns: 1.050fr 1fr; align-items: center; min-height: 460px; background: var(--cereza); color: #fff; overflow: hidden; }
+.cierre-texto { padding: 56px 0 56px max(5vw, 20px, calc((100vw - 1160px) / 2)); }
+.cierre h2 { color: #fff; }
+.cierre p { margin: 14px 0 26px; max-width: 26em; }
+.cierre :focus-visible, .eventos :focus-visible { outline-color: #fff; }
+.reflejo { align-self: stretch; position: relative; }
+.reflejo svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+
+.pie { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 24px; padding: 28px var(--lado); }
+.fija { display: none; }
+
+/* Pantallas medianas y celular: las cerezas van arriba y el texto debajo */
+@media (max-width: 1160px) {
+  #escena-ancha { display: none; }
+  #escena-celular { display: block; max-width: 720px; margin-inline: auto; }
+  .portada-texto { position: static; width: auto; padding: 14px 20px 32px; }
+  h1 { font-size: clamp(2.700rem, 13cqw, 5rem); }
+  .portada-texto p { margin: 10px 0 18px; }
+  .resenas { max-width: none; margin-top: 8px; }
+}
+@media (max-width: 940px) {
+  .cabecera .ancha { display: none; }
+}
+@media (max-width: 760px) {
+  body { font-size: 1.125rem; }
+  .marca { font-size: 1rem; }
+  .portada-texto .boton, .cierre .boton { width: 100%; }
+  .rama { grid-template-columns: minmax(0, 1fr); border: 0; margin-top: 30px; gap: 34px; }
+  .paquete { padding-right: 0; border-top: 9px solid var(--hoja); border-radius: 9px 9px 0 0; }
+  .racimo svg { width: 176px; height: 120px; }
+  .visita, .dudas dl div, .cierre { grid-template-columns: minmax(0, 1fr); }
+  .cierre-texto { padding: 48px 20px 28px; }
+  .reflejo { height: 270px; }
+  .pie { padding-bottom: 104px; }
+  .fija { display: block; position: fixed; inset: auto 0 0; z-index: 5; padding: 10px 12px calc(10px + env(safe-area-inset-bottom, 0px)); background: #fff; box-shadow: 0 -3px 14px rgb(61 10 22 / .18); }
+  .fija .boton { width: 100%; }
+}
+@media (max-width: 350px) {
+  .cabecera nav { display: none; }
+  .boton { padding-inline: 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .cuelga { animation: none; }
+}

@@ -1,0 +1,122 @@
+:root {
+  color-scheme: light;
+  --papel: #ffffff;
+  --muro: #2a9d99;
+  --muro-hondo: #17716e;
+  --pizarra: #2b393c;
+  --madera: #b9783f;
+  --gis: #fdfbef;
+  --gis-amarillo: #ffe26a;
+  --gis-rosa: #ffb0a8;
+  --tinta: #1c2c2f;
+  --suave: #546568;
+  --hondo: #1c2c2f;
+  --linea: #c9dcdb;
+  --foco: #1c2c2f;
+  --boton: #ffe26a;
+  --boton-sobre: #fff09f;
+  --boton-texto: #1c2c2f;
+  --radio: 8px;
+  --titulo: "Barlow Semi Condensed", "Arial Narrow", sans-serif;
+  --letra: "Barlow Semi Condensed", "Arial Narrow", sans-serif;
+  --peso: 700;
+  --lado: max(5vw, 20px, calc((100% - 1160px) / 2));
+}
+* { box-sizing: border-box; min-width: 0; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--papel); color: var(--tinta); font: 400 18px/1.5 var(--letra); }
+h1, h2, h3, p, ul, ol, dl, dd, address { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+address { font-style: normal; }
+h1, h2 { font-family: var(--titulo); font-weight: var(--peso); line-height: 1.05; text-wrap: balance; }
+h2 { font-size: clamp(2rem, 4vw, 3.1rem); }
+h3 { font-size: 1.25rem; line-height: 1.2; }
+a { color: inherit; }
+button { font: inherit; color: inherit; }
+svg { display: block; }
+.oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.iconos { position: absolute; }
+:focus-visible { outline: 3px solid var(--foco); outline-offset: 3px; }
+.boton { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 58px; padding: 12px 26px; border-radius: var(--radio); background: var(--boton); color: var(--boton-texto); font-weight: 700; font-size: 1.1rem; line-height: 1.15; text-align: center; text-decoration: none; }
+.boton:hover { background: var(--boton-sobre); }
+.boton svg { flex: none; width: 24px; height: 24px; fill: currentColor; }
+.cabecera { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 8px var(--lado); }
+.marca { display: inline-flex; align-items: center; min-height: 44px; font-family: var(--titulo); font-weight: var(--peso); font-size: 1.35rem; line-height: 1.1; text-decoration: none; }
+.cabecera nav { display: flex; margin-right: -12px; }
+.cabecera nav a { display: inline-flex; align-items: center; min-height: 48px; padding-inline: 12px; font-weight: 600; text-decoration: none; white-space: nowrap; }
+.cabecera nav a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.resenas a { display: inline-block; padding-block: 8px; text-underline-offset: 4px; }
+.aviso { color: var(--suave); font-size: 1rem; }
+#horario div { display: flex; justify-content: space-between; gap: 18px; padding: 11px 0; border-bottom: 1px solid var(--linea); }
+#horario dd { font-weight: 700; text-align: right; white-space: nowrap; }
+address strong, address span { display: block; }
+address strong { font-size: 1.3rem; line-height: 1.3; }
+.acciones { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; margin-top: 18px; }
+.acciones a:not(.boton) { display: inline-flex; align-items: center; gap: .3em; min-height: 48px; font-weight: 700; text-underline-offset: 5px; }
+.fuente { margin-top: 14px; color: var(--suave); font-size: 1rem; }
+details { border-bottom: 1px solid var(--linea); }
+summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 60px; padding-block: 12px; font-weight: 700; line-height: 1.3; cursor: pointer; list-style: none; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; font-size: 1.7rem; font-weight: 400; line-height: 1; }
+details[open] summary::after { content: "−"; }
+details p { padding-bottom: 18px; max-width: 36em; }
+.pie { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 24px; padding: 26px var(--lado); background: var(--hondo); color: #fff; }
+.fija { position: fixed; z-index: 10; left: 0; right: 0; bottom: 0; padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); background: var(--papel); box-shadow: 0 -1px 0 var(--linea); }
+.fija .boton { width: 100%; }
+.sin-js { padding: 20px var(--lado); }
+@media (min-width: 861px) { .fija { display: none; } }
+/* Portada: salón de escuela con muro a dos colores y un pizarrón que explica la falla */
+.portada { padding: 6px var(--lado) 40px; background: linear-gradient(#fff 0 150px, var(--muro-hondo) 150px 160px, var(--muro) 160px); }
+.portada h1 { font-size: clamp(2.5rem, 5.400vw, 4.700rem); letter-spacing: -.02em; line-height: .98; max-width: 14em; }
+.tablero { display: grid; grid-template-columns: 250px 1fr; gap: 0 28px; align-items: end; margin-top: 26px; }
+fieldset { margin: 0; padding: 0 0 18px; border: 0; }
+legend { padding: 0 0 8px; font-weight: 700; font-size: 1.15rem; }
+#fallas { display: grid; gap: 8px; }
+#fallas label { position: relative; }
+#fallas input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+#fallas span { display: flex; align-items: center; min-height: 52px; padding: 8px 16px; border-radius: 6px; background: #fff; font-weight: 600; font-size: 1.1rem; line-height: 1.15; box-shadow: inset 0 0 0 1px var(--linea); }
+#fallas input:checked + span { background: var(--pizarra); color: var(--gis-amarillo); }
+#fallas input:focus-visible + span { outline: 3px solid var(--tinta); outline-offset: 3px; }
+.pizarron { position: relative; display: grid; grid-template-columns: 1.25fr 1fr; gap: 20px; align-items: center; min-height: 400px; padding: 20px 28px 30px; border: 14px solid var(--madera); border-radius: 6px; background: var(--pizarra); color: var(--gis); box-shadow: 0 10px 0 -2px #8b5628; }
+.pizarron svg { width: 100%; height: auto; }
+.trazos { fill: none; stroke: var(--gis); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+.trazos .y { stroke: var(--gis-amarillo); }
+.trazos .r { stroke: var(--gis-rosa); }
+.pizarron text { font: 27px "Gochi Hand", cursive; fill: var(--gis-amarillo); stroke: none; }
+.apunte { font-family: "Gochi Hand", cursive; font-size: 1.4rem; line-height: 1.22; }
+.apunte b { display: block; margin-bottom: 8px; color: var(--gis-amarillo); font-size: 2rem; font-weight: 400; line-height: 1; }
+.apunte em { display: block; margin-top: 12px; color: var(--gis-rosa); font-style: normal; }
+.portada .cierre { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 28px; margin-top: 30px; }
+.servicios { display: grid; grid-template-columns: 1fr 2fr; gap: 20px 72px; padding: clamp(48px, 7vw, 92px) var(--lado); }
+.servicios ul { display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; }
+.servicios li { padding: 16px 0; border-bottom: 1px solid var(--linea); }
+.servicios .aviso { grid-column: 2; }
+.metodo { padding: clamp(44px, 6vw, 78px) var(--lado); background: var(--pizarra); color: var(--gis); --foco: #fff; }
+.metodo ol { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin-top: 24px; counter-reset: n; }
+.metodo li { counter-increment: n; font-size: 1.1rem; }
+.metodo b { display: block; color: var(--gis-amarillo); font: 400 2.1rem/1.1 "Gochi Hand", cursive; }
+.metodo b::before { content: counter(n) ". "; }
+.donde { display: grid; grid-template-columns: 1.2fr 1fr; gap: 40px 72px; padding: clamp(48px, 7vw, 92px) var(--lado); }
+.donde h2 { margin-bottom: 18px; }
+.dudas { display: grid; grid-template-columns: 1fr 2fr; gap: 20px 72px; padding: 0 var(--lado) clamp(56px, 7vw, 92px); }
+
+@media (max-width: 860px) {
+  .cabecera .ancha { display: none; }
+  .portada .boton, .cierre .boton { width: 100%; }
+  .tablero, .pizarron, .servicios, .servicios ul, .metodo ol, .donde, .dudas { grid-template-columns: minmax(0, 1fr); }
+  .portada { background: linear-gradient(#fff 0 330px, var(--muro-hondo) 330px 340px, var(--muro) 340px); padding-bottom: 28px; }
+  .tablero { margin-top: 14px; }
+  fieldset { padding-bottom: 12px; }
+  #fallas { grid-template-columns: 1fr 1fr; }
+  #fallas span { padding-inline: 12px; }
+  .pizarron { gap: 6px; min-height: 0; padding: 8px 16px 18px; border-width: 10px; }
+  .apunte { min-height: 174px; font-size: 1.25rem; }
+  .portada .cierre { margin-top: 22px; }
+  .servicios .aviso { grid-column: auto; }
+  .metodo ol { gap: 20px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

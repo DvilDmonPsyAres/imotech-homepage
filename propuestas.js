@@ -1,6 +1,66 @@
 // Páginas creadas con el skill propuesta-web. La escribe publicar.py: no la edites a mano.
 const PROPUESTAS = [
   {
+    "id": "hospital-veterinario-medica-pet",
+    "cliente": "Hospital Veterinario Médica Pet",
+    "giro": "Hospital veterinario en San Nicolás",
+    "imagen": "img/propuestas/hospital-veterinario-medica-pet.webp"
+  },
+  {
+    "id": "veterinaria-dra-porras",
+    "cliente": "Veterinaria Dra. Porras",
+    "giro": "Veterinaria de animales exóticos en Apodaca",
+    "imagen": "img/propuestas/veterinaria-dra-porras.webp"
+  },
+  {
+    "id": "veterinaria-san-carlos",
+    "cliente": "Veterinaria San Carlos",
+    "giro": "Veterinaria en Juárez",
+    "imagen": "img/propuestas/veterinaria-san-carlos.webp"
+  },
+  {
+    "id": "white-spa-y-salon",
+    "cliente": "White Spa y Salón",
+    "giro": "Spa y salón en San Nicolás",
+    "imagen": "img/propuestas/white-spa-y-salon.webp"
+  },
+  {
+    "id": "veterinaria-ha-del",
+    "cliente": "Veterinaria Ha-Del",
+    "giro": "Veterinaria y estética en Juárez",
+    "imagen": "img/propuestas/veterinaria-ha-del.webp"
+  },
+  {
+    "id": "dental-diagnostic",
+    "cliente": "Dental Diagnostic",
+    "giro": "Dentista en Monterrey",
+    "imagen": "img/propuestas/dental-diagnostic.webp"
+  },
+  {
+    "id": "altum-eventos",
+    "cliente": "Altum Eventos",
+    "giro": "Salón de eventos en Escobedo",
+    "imagen": "img/propuestas/altum-eventos.webp"
+  },
+  {
+    "id": "pink-dream-spa",
+    "cliente": "Pink & Dream Spa",
+    "giro": "Spa y brunch en Guadalupe",
+    "imagen": "img/propuestas/pink-dream-spa.webp"
+  },
+  {
+    "id": "mecanica-el-profe",
+    "cliente": "Mecánica El Profe",
+    "giro": "Taller mecánico en Apodaca",
+    "imagen": "img/propuestas/mecanica-el-profe.webp"
+  },
+  {
+    "id": "taller-bravo-auto-performance",
+    "cliente": "Taller Bravo Auto Performance",
+    "giro": "Taller mecánico en Monterrey",
+    "imagen": "img/propuestas/taller-bravo-auto-performance.webp"
+  },
+  {
     "id": "gema-eventos",
     "cliente": "Gema Eventos",
     "giro": "Salón de eventos en Apodaca",

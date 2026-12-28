@@ -1,0 +1,20 @@
+/* Tortuga vista desde arriba. Cada placa lleva la cara de un paciente. */
+const dibujarTortuga = (() => {
+  const ojo = (x, y, r = 4) => `<circle cx="${x}" cy="${y}" r="${r}" fill="#2e1704"/>`;
+  const CARAS = {
+    conejo: `<g fill="#fff"><ellipse cx="-13" cy="-24" rx="8" ry="22" transform="rotate(-8 -13 -24)"/><ellipse cx="13" cy="-24" rx="8" ry="22" transform="rotate(8 13 -24)"/><ellipse cy="12" rx="27" ry="24"/></g><g fill="#f6a9b0"><ellipse cx="-13" cy="-24" rx="3.500" ry="14" transform="rotate(-8 -13 -24)"/><ellipse cx="13" cy="-24" rx="3.500" ry="14" transform="rotate(8 13 -24)"/><path d="M-5 14h10l-5 6z"/></g>${ojo(-11, 7)}${ojo(11, 7)}`,
+    tortuga: `<path d="M22 14c0-12 20-14 20 0 0 8-8 10-20 8z" fill="#8cc152"/><path d="M-24 18h10v14h-10zM8 18h10v14H8z" fill="#8cc152"/><path d="M-36 22C-34-22 22-22 26 22z" fill="#2f7d4f"/><path d="M-18 20l4-18 12-6 12 6 4 18" fill="none" stroke="#bfe3a0" stroke-width="4" stroke-linejoin="round"/>${ojo(34, 12, 3)}`,
+    ave: `<path d="M-24 34C-34-6-20-36 4-36 26-36 34-14 28 4 24 22 14 30 10 34z" fill="#e2452f"/><path d="M-24 34C-32 8-26-10-16-18-6 0-6 20-8 34z" fill="#1d8fd1"/><path d="M22-18C42-18 42 4 30 12 28 2 22-2 18-4z" fill="#2e1704"/><circle cx="10" cy="-14" r="10" fill="#fff"/>${ojo(11, -14)}`,
+    gecko: `<path d="M0 36C-22 30-34 8-28-10-22-28-10-34 0-34 10-34 22-28 28-10 34 8 22 30 0 36z" fill="#8bd450"/><g fill="#5aa62c"><circle cy="-20" r="5"/><circle cx="-10" cy="-8" r="4"/><circle cx="10" cy="-8" r="4"/></g><circle cx="-24" cy="2" r="9" fill="#ffe08a"/><circle cx="24" cy="2" r="9" fill="#ffe08a"/>${ojo(-24, 2)}${ojo(24, 2)}<path d="M-12 22Q0 30 12 22" stroke="#2e1704" stroke-width="3" fill="none" stroke-linecap="round"/>`,
+    huron: `<circle cx="-22" cy="-20" r="10" fill="#8b5a36"/><circle cx="22" cy="-20" r="10" fill="#8b5a36"/><path d="M0 34C-26 30-34 4-26-14-18-30 18-30 26-14 34 4 26 30 0 34z" fill="#f3e3cf"/><path d="M-28-6C-16-14-6-6 0 0 6-6 16-14 28-6 28 10 14 12 0 6-14 12-28 10-28-6z" fill="#5b3820"/><circle cx="-13" cy="0" r="4" fill="#fff"/><circle cx="13" cy="0" r="4" fill="#fff"/><ellipse cy="18" rx="6" ry="4" fill="#d9626b"/>`,
+    erizo: `<path d="${Array.from({ length: 15 }, (_, i) => { const a = Math.PI * (0.92 + i * 0.083), b = a + 0.13; return `${i ? "L" : "M"}${(Math.cos(a) * 28).toFixed(1)} ${(Math.sin(a) * 26 + 8).toFixed(1)}L${(Math.cos(b) * 42).toFixed(1)} ${(Math.sin(b) * 42 + 8).toFixed(1)}`; }).join("")}L28 14z" fill="#6b4a33"/><path d="M-28 10C-20-8 20-8 28 10 28 28 10 36 0 36-10 36-28 28-28 10z" fill="#f5dcc0"/>${ojo(-12, 12)}${ojo(12, 12)}<circle cy="24" r="5" fill="#2e1704"/>`,
+    cuyo: `<ellipse cy="4" rx="36" ry="28" fill="#fff"/><path d="M-36 4C-36-14-20-24 0-24V32C-22 32-36 20-36 4z" fill="#c9772c"/><ellipse cx="-25" cy="-20" rx="10" ry="8" fill="#9c5517"/><ellipse cx="25" cy="-20" rx="10" ry="8" fill="#9c5517"/>${ojo(-15, 2)}${ojo(15, 2)}<path d="M-5 14h10l-5 6z" fill="#d9626b"/>`,
+  };
+  const LUGARES = [[0, 0], [0, -116], [101, -58], [101, 58], [0, 116], [-101, 58], [-101, -58]];
+  const hexagono = "M-62 0L-31-54H31L62 0 31 54H-31z";
+  return (pacientes) => `<svg viewBox="0 0 520 600" role="group" aria-label="Pacientes que atendemos">
+<g fill="#79b94c" stroke="#4d8a2a" stroke-width="6" stroke-linejoin="round"><path d="M260 128C216 126 210 82 218 52 226 18 294 18 302 52 310 82 304 126 260 128z"/><path d="M112 190C60 176 30 132 38 100 74 92 130 114 158 146zM408 190C460 176 490 132 482 100 446 92 390 114 362 146zM106 420C62 446 46 492 60 520 98 518 142 490 158 458zM414 420C458 446 474 492 460 520 422 518 378 490 362 458zM240 506h40l-20 52z"/></g>
+${ojo(238, 58, 6)}${ojo(282, 58, 6)}<path d="M246 84Q260 92 274 84" stroke="#2e1704" stroke-width="4" fill="none" stroke-linecap="round"/>
+<ellipse cx="260" cy="310" rx="196" ry="208" fill="#7a3d12"/><ellipse cx="260" cy="306" rx="178" ry="190" fill="#a5611c"/>
+${pacientes.slice(0, 7).map((p, i) => `<g class="placa" role="button" tabindex="0" aria-pressed="false" aria-label="${p.nombre}" transform="translate(${260 + LUGARES[i][0]} ${306 + LUGARES[i][1]})"><path class="fondo" d="${hexagono}"/>${CARAS[p.dibujo] || ""}</g>`).join("")}</svg>`;
+})();

@@ -1,6 +1,66 @@
 // Páginas creadas con el skill propuesta-web. La escribe publicar.py: no la edites a mano.
 const PROPUESTAS = [
   {
+    "id": "centro-de-rehabilitacion-rodriguez",
+    "cliente": "Centro de Rehabilitación Rodríguez",
+    "giro": "Rehabilitación física en Apodaca",
+    "imagen": "img/propuestas/centro-de-rehabilitacion-rodriguez.webp"
+  },
+  {
+    "id": "elite-eventos-gold",
+    "cliente": "Elite Eventos Gold",
+    "giro": "Salón de eventos en Guadalupe",
+    "imagen": "img/propuestas/elite-eventos-gold.webp"
+  },
+  {
+    "id": "ciudadela-eventos",
+    "cliente": "Ciudadela Eventos",
+    "giro": "Salón para fiestas en Juárez",
+    "imagen": "img/propuestas/ciudadela-eventos.webp"
+  },
+  {
+    "id": "proyecto-dental",
+    "cliente": "Proyecto Dental",
+    "giro": "Dentista y ortodoncia en Juárez",
+    "imagen": "img/propuestas/proyecto-dental.webp"
+  },
+  {
+    "id": "podologa-patricia-diaz",
+    "cliente": "Podóloga Patricia Díaz",
+    "giro": "Podología en San Nicolás",
+    "imagen": "img/propuestas/podologa-patricia-diaz.webp"
+  },
+  {
+    "id": "dental-igra",
+    "cliente": "Dental IGRA",
+    "giro": "Dentista en Apodaca",
+    "imagen": "img/propuestas/dental-igra.webp"
+  },
+  {
+    "id": "ap-fisioterapia",
+    "cliente": "AP Fisioterapia",
+    "giro": "Fisioterapia en Guadalupe",
+    "imagen": "img/propuestas/ap-fisioterapia.webp"
+  },
+  {
+    "id": "rehabilitacion-fisica-tfo",
+    "cliente": "Rehabilitación Física TFO",
+    "giro": "Rehabilitación física en San Nicolás",
+    "imagen": "img/propuestas/rehabilitacion-fisica-tfo.webp"
+  },
+  {
+    "id": "k-dent-consultorio-dental",
+    "cliente": "K Dent Consultorio Dental",
+    "giro": "Dentista en Escobedo",
+    "imagen": "img/propuestas/k-dent-consultorio-dental.webp"
+  },
+  {
+    "id": "veterinaria-vista-hermosa",
+    "cliente": "Veterinaria Vista Hermosa",
+    "giro": "Veterinaria y estética en Monterrey",
+    "imagen": "img/propuestas/veterinaria-vista-hermosa.webp"
+  },
+  {
     "id": "san-antonio-eventos",
     "cliente": "San Antonio Eventos",
     "giro": "Salón de eventos en Juárez",

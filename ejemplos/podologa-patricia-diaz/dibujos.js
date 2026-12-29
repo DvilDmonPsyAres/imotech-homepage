@@ -1,0 +1,14 @@
+/* Zapato de lado con el pie visible por dentro. El punto rojo marca la zona del consejo. */
+const dibujarZapato = (tipo) => {
+  const plano = "M150 60H262Q258 160 300 196 380 226 470 244 536 256 546 286 548 306 520 308H160Q118 306 122 262 136 220 146 170z";
+  const alto = "M126 0H232Q236 70 290 130 360 206 440 262 500 282 540 288 552 306 528 312H440Q380 306 320 250 250 190 170 172 112 160 112 120 124 60 126 0z";
+  const pie = tipo === "tacon" ? alto : plano;
+  const dibujo = {
+    tenis: `<path d="M106 176Q116 134 150 150 210 178 262 146 300 190 372 208 470 220 548 240 594 256 590 312H96Q88 240 106 176z" fill="#ff7a4d" fill-opacity=".82"/><path d="M84 306H596q12 0 10 18-4 28-34 28H112q-30 0-32-30 0-16 4-16z" fill="#fff"/><path d="M84 330H606" stroke="#3c1f4a" stroke-width="5"/><g stroke="#fff" stroke-width="11" stroke-linecap="round"><path d="M300 178l-22 34M338 194l-20 36M378 206l-16 36"/></g><path d="M150 236q70 50 150 6" stroke="#fff" stroke-width="14" fill="none" stroke-linecap="round"/>`,
+    tacon: `<path d="M98 108Q104 72 128 84 178 128 238 130 320 214 420 252 520 262 580 292 594 312 572 320H436Q372 316 312 262 250 208 168 190 104 176 98 108z" fill="#e5325b" fill-opacity=".82"/><path d="M100 150Q104 180 150 190 138 260 132 344h-24Q104 240 100 150z" fill="#a81e40"/><path d="M168 192Q250 208 312 264 372 318 436 322H578" stroke="#a81e40" stroke-width="10" fill="none" stroke-linecap="round"/>`,
+    bota: `<path d="M112 6H290V150Q320 196 400 204 520 214 568 246 592 268 588 316H96Q104 160 112 6z" fill="#b8742f" fill-opacity=".84"/><path d="M84 306H592q12 0 10 20l-2 28H476l-10-12H230l-8 16H92q-12-26-8-52z" fill="#3c1f4a"/><path d="M106 22H296" stroke="#7a4717" stroke-width="20" stroke-linecap="round"/><g stroke="#ffe3b0" stroke-width="8" stroke-linecap="round"><path d="M236 70h50M236 104h50M244 138h50M272 172l44-16M314 200l34-26"/></g>`,
+    sandalia: `<path d="M100 306H566q22 0 20 16-4 22-32 22H118q-28 0-30-22 0-16 12-16z" fill="#8a4a22"/><path d="M330 214Q350 260 318 312h80Q424 266 404 228zM434 236Q446 274 428 312h62Q504 280 494 250z" fill="#d98a45"/><path d="M140 214q70 34 146-22l14 22q-80 62-166 26z" fill="#d98a45"/><circle cx="288" cy="204" r="9" fill="#fff"/>`,
+  }[tipo];
+  const [x, y] = { tenis: [528, 278], tacon: [470, 286], bota: [500, 280], sandalia: [132, 282] }[tipo];
+  return `<svg viewBox="40 -20 600 400" aria-hidden="true"><ellipse cx="340" cy="354" rx="280" ry="16" fill="#a9bd5a"/><path d="${pie}" fill="#f0b890"/><path d="M470 ${tipo === "tacon" ? 274 : 248}q12 14 8 34M500 ${tipo === "tacon" ? 282 : 254}q10 12 6 28" stroke="#c98662" stroke-width="4" fill="none" stroke-linecap="round"/>${dibujo}<circle class="punto" cx="${x}" cy="${y}" r="24" fill="#d3132f" opacity=".45"/><circle cx="${x}" cy="${y}" r="12" fill="#d3132f" stroke="#fff" stroke-width="4"/></svg>`;
+};

@@ -1,6 +1,66 @@
 // Páginas creadas con el skill propuesta-web. La escribe publicar.py: no la edites a mano.
 const PROPUESTAS = [
   {
+    "id": "san-antonio-eventos",
+    "cliente": "San Antonio Eventos",
+    "giro": "Salón de eventos en Juárez",
+    "imagen": "img/propuestas/san-antonio-eventos.webp"
+  },
+  {
+    "id": "la-palapa-eventos",
+    "cliente": "La Palapa Eventos",
+    "giro": "Jardín de eventos en Escobedo",
+    "imagen": "img/propuestas/la-palapa-eventos.webp"
+  },
+  {
+    "id": "nc-eventos",
+    "cliente": "NC Eventos",
+    "giro": "Salón para fiestas en Guadalupe",
+    "imagen": "img/propuestas/nc-eventos.webp"
+  },
+  {
+    "id": "edent-clinica-dental",
+    "cliente": "Edent Clínica Dental",
+    "giro": "Dentista y ortodoncia en Escobedo",
+    "imagen": "img/propuestas/edent-clinica-dental.webp"
+  },
+  {
+    "id": "zavala-barber-shop",
+    "cliente": "Zavala Barber Shop",
+    "giro": "Barbería en Apodaca",
+    "imagen": "img/propuestas/zavala-barber-shop.webp"
+  },
+  {
+    "id": "makar-automotriz",
+    "cliente": "MAKAR Automotriz",
+    "giro": "Enderezado y pintura en Monterrey",
+    "imagen": "img/propuestas/makar-automotriz.webp"
+  },
+  {
+    "id": "taller-mecanico-las-torres",
+    "cliente": "Taller Mecánico Las Torres",
+    "giro": "Taller mecánico en Escobedo",
+    "imagen": "img/propuestas/taller-mecanico-las-torres.webp"
+  },
+  {
+    "id": "dentarias-i",
+    "cliente": "Dentarias i",
+    "giro": "Dentista y ortodoncia en San Nicolás",
+    "imagen": "img/propuestas/dentarias-i.webp"
+  },
+  {
+    "id": "amvar-eventos",
+    "cliente": "Amvar Eventos",
+    "giro": "Salón de eventos en Juárez",
+    "imagen": "img/propuestas/amvar-eventos.webp"
+  },
+  {
+    "id": "genesis-hospital-veterinario",
+    "cliente": "Génesis Hospital Veterinario",
+    "giro": "Hospital veterinario en San Nicolás",
+    "imagen": "img/propuestas/genesis-hospital-veterinario.webp"
+  },
+  {
     "id": "climas-y-servicios-montoya",
     "cliente": "Climas y Servicios Montoya",
     "giro": "Reparación de climas en San Nicolás",

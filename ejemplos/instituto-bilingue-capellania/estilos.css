@@ -1,0 +1,113 @@
+:root {
+  color-scheme: light;
+  --papel: #ffffff;
+  --pizarra: #1d4a3c;
+  --pizarra-honda: #143529;
+  --madera: #c98d4e;
+  --madera-honda: #8a5524;
+  --renglon: #bcd9ec;
+  --margen: #d9455f;
+  --tinta: #17324f;
+  --suave: #47617c;
+  --linea: #bcd9ec;
+  --foco: #17324f;
+  --boton: #ffe27a;
+  --boton-sobre: #fff0b3;
+  --boton-texto: #143529;
+  --titulo: "Playwrite MX", "Segoe Script", cursive;
+  --letra: "Andika", "Trebuchet MS", sans-serif;
+  --lado: max(5vw, 20px, calc((100% - 1160px) / 2));
+}
+* { box-sizing: border-box; min-width: 0; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--papel); color: var(--tinta); font: 400 18px/1.55 var(--letra); }
+h1, h2, h3, p, ul, ol, dl, dd, address { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+address { font-style: normal; }
+h1, h2 { font-family: var(--titulo); text-wrap: balance; }
+a { color: inherit; }
+button { font: inherit; color: inherit; cursor: pointer; }
+svg { display: block; }
+.iconos { position: absolute; }
+:focus-visible { outline: 3px solid var(--foco); outline-offset: 3px; }
+.boton { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 58px; padding: 12px 26px; background: var(--boton); color: var(--boton-texto); font-weight: 700; line-height: 1.2; text-align: center; text-decoration: none; }
+.boton:hover { background: var(--boton-sobre); }
+.boton svg { flex: none; width: 24px; height: 24px; fill: currentColor; }
+.cabecera { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 8px var(--lado); }
+.marca { display: inline-flex; align-items: center; min-height: 48px; font-family: var(--titulo); line-height: 1.2; text-decoration: none; }
+.cabecera nav { display: flex; margin-right: -12px; }
+.cabecera nav a { display: inline-flex; align-items: center; min-height: 48px; padding-inline: 12px; font-weight: 600; text-decoration: none; white-space: nowrap; }
+.cabecera nav a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.aviso, .fuente { color: var(--suave); font-size: 1rem; }
+.enlace { display: inline-flex; align-items: center; gap: .3em; min-height: 48px; font-weight: 700; text-underline-offset: 5px; }
+summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 60px; padding-block: 12px; font-weight: 700; line-height: 1.35; cursor: pointer; list-style: none; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; font-size: 1.7rem; font-weight: 400; line-height: 1; }
+details[open] summary::after { content: "−"; }
+details p { padding-bottom: 18px; max-width: 38em; }
+.pie { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 24px; padding: 26px var(--lado); }
+.fija { position: fixed; z-index: 10; left: 0; right: 0; bottom: 0; padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); background: var(--papel); box-shadow: 0 -1px 0 var(--linea); }
+.fija .boton { width: 100%; }
+.sin-js { padding: 20px var(--lado); }
+@media (min-width: 861px) { .fija { display: none; } }
+@media (max-width: 860px) { .cabecera .ancha { display: none; } }
+.marca { font-size: 1.1rem; font-weight: 400; line-height: 1.6; }
+h2 { font-weight: 400; font-size: clamp(1.45rem, 2.5vw, 2rem); line-height: 1.7; }
+h3 { font-size: 1.15rem; }
+.boton { border-radius: 6px; }
+
+/* Pizarrón: los gises de la repisa cambian el idioma del dibujo */
+.pizarron { --foco: #ffffff; display: grid; grid-template-columns: 1fr 1.25fr; gap: 0 48px; align-items: center; padding: 26px var(--lado) 0; background: var(--pizarra); color: #ffffff; }
+.pizarron h1 { font-weight: 400; font-size: clamp(1.75rem, 3.3vw, 2.75rem); line-height: 1.65; }
+.pizarron-texto p { margin: 14px 0 24px; max-width: 24em; font-size: 1.2rem; }
+.dibujo svg { width: 100%; height: auto; max-height: 505px; }
+.dibujo text { font-family: var(--titulo); font-size: 27px; fill: #ffffff; text-anchor: middle; }
+.trazo { fill: none; stroke: var(--gis, #fff); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; transition: stroke .3s; }
+.escribe { animation: escribir .5s ease-out both; }
+@keyframes escribir { from { clip-path: inset(-20% 100% -20% 0); } to { clip-path: inset(-20% -5% -20% -5%); } }
+.repisa { grid-column: 1 / -1; display: flex; align-items: flex-end; justify-content: space-between; gap: 12px 30px; margin-inline: calc(var(--lado) * -1); padding: 22px var(--lado) 0; background: linear-gradient(var(--pizarra) 50px, var(--madera) 50px, var(--madera) calc(100% - 10px), var(--madera-honda) calc(100% - 10px)); }
+.repisa p { margin: 40px 0 22px; padding: 4px 0; color: #2b1705; background-color: var(--madera); font-weight: 700; }
+.gises { display: flex; gap: 16px; padding-bottom: 26px; }
+.gises button { min-width: 138px; min-height: 52px; padding: 8px 18px; border: 0; border-radius: 8px 14px 14px 8px; background: var(--c); color: #17261f; font-weight: 700; box-shadow: inset 0 -9px 0 rgb(0 0 0 / .13); transition: transform .25s; }
+.gises button:hover { transform: translateY(-5px); }
+.gises button[aria-pressed="true"] { transform: translateY(-16px) rotate(-3deg); }
+.gises button[aria-pressed="true"]::before { content: "✓ "; }
+
+/* Hoja de cuaderno rayado, con separadores por nivel */
+.cuaderno { display: grid; grid-template-columns: 1.15fr 1fr; gap: 56px; padding: clamp(48px, 7vw, 88px) var(--lado); }
+.hoja { --r: 40px; padding: var(--r) 24px var(--r) 76px; background: linear-gradient(90deg, transparent 54px, var(--margen) 54px, var(--margen) 56px, transparent 56px), repeating-linear-gradient(transparent 0 38px, var(--renglon) 38px 40px); }
+.hoja h2, .hoja p { line-height: var(--r); }
+.hoja h2 { margin-bottom: var(--r); }
+.hoja p + p { margin-top: var(--r); }
+.hoja .opinion { font-weight: 700; }
+.separadores ul { margin: 20px 0 16px; }
+.separadores li { padding: 16px 20px; border-left: 14px solid var(--c); }
+.separadores li + li { margin-top: 10px; }
+.separadores li { background: #eef6fb; }
+
+.visita { padding: clamp(44px, 6vw, 76px) var(--lado); background: #dcebf5; }
+.visita-datos { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 28px 48px; margin: 26px 0 40px; }
+.visita-datos h3 { margin-bottom: 6px; }
+.dudas details { border-top: 2px solid #9dbfd6; }
+.pie { background: var(--pizarra-honda); color: #ffffff; }
+
+@media (max-width: 860px) {
+  .pizarron { grid-template-columns: minmax(0, 1fr); padding-top: 14px; }
+  .pizarron h1 { font-size: 1.55rem; }
+  .pizarron-texto p { margin: 8px 0 16px; font-size: 1.05rem; }
+  .pizarron-texto .boton { width: 100%; }
+  .dibujo { margin-top: 18px; }
+  .dibujo text { font-size: 32px; }
+  .repisa { flex-direction: column; align-items: stretch; background: var(--madera); margin-top: 14px; padding-top: 14px; }
+  .repisa p { margin: 0; }
+  .gises { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; padding-bottom: 22px; }
+  .gises button { min-width: 0; }
+  .gises button[aria-pressed="true"] { transform: rotate(-2deg); outline: 3px solid #2b1705; }
+  .cuaderno, .visita-datos { grid-template-columns: minmax(0, 1fr); }
+  .hoja { margin-inline: -20px; padding: 40px 18px 40px 52px; background: linear-gradient(90deg, transparent 36px, var(--margen) 36px, var(--margen) 38px, transparent 38px), repeating-linear-gradient(transparent 0 38px, var(--renglon) 38px 40px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

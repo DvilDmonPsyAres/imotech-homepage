@@ -53,7 +53,7 @@ h3 { font-size: 1.375rem; line-height: 1.25; letter-spacing: -0.015em; }
 .saltar:focus { top: 1rem; }
 
 :focus-visible { outline: 3px solid var(--violeta); outline-offset: 3px; }
-.noche :focus-visible, .cierre :focus-visible, .agente-precio :focus-visible, .plan--fuerte :focus-visible { outline-color: #fff; }
+.noche :focus-visible, .catalogos :focus-visible, .cierre :focus-visible, .agente-precio :focus-visible, .plan--fuerte :focus-visible { outline-color: #fff; }
 
 /* ---------- Botones ---------- */
 
@@ -195,7 +195,32 @@ h3 { font-size: 1.375rem; line-height: 1.25; letter-spacing: -0.015em; }
 .galeria span { font-weight: 300; color: var(--ciruela-suave); }
 .propuestas .boton { margin-top: 2.5rem; }
 .propuestas .nota { margin-top: 2rem; }
+.propuestas .boton { background: none; color: inherit; font-family: inherit; font-size: inherit; }
+@media (hover: hover) { .propuestas .boton:hover { background: var(--ciruela); color: #fff; } }
 @media (hover: hover) { .galeria a:hover b { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; } .galeria a:hover img { border-color: var(--violeta); } }
+
+/* ---------- Catálogos ---------- */
+
+.catalogos { padding-block: var(--aire); background: var(--ciruela); color: #fff; }
+.catalogos[hidden], .catalogos .boton[hidden] { display: none; }
+.catalogos__fila { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: clamp(2rem, 6vw, 5rem); align-items: start; }
+.catalogos__texto { position: sticky; top: calc(var(--alto-barra) + 2.5rem); }
+.catalogos .entrada { margin-top: 1.25rem; color: #e9def3; }
+.catalogos .nota { margin-top: 2rem; color: #d5c7e6; }
+/* El más reciente va en grande; los demás, en renglones. */
+.indice li + li { border-top: 1px solid #8d6d99; }
+.indice a { display: grid; grid-template-columns: 11rem minmax(0, 1fr); grid-template-rows: 1fr auto auto 1fr; column-gap: 1.5rem; margin-block: 1.25rem; border-radius: var(--radio); text-decoration: none; }
+.indice img { grid-row: 1 / -1; width: 100%; aspect-ratio: 8 / 5; object-fit: cover; object-position: top; border-radius: var(--radio); }
+.indice b { grid-area: 2 / 2; font-size: 1.25rem; font-weight: 600; line-height: 1.3; }
+.indice span { grid-area: 3 / 2; font-weight: 300; color: #d5c7e6; }
+.indice li:first-child a { display: block; margin-top: 0; }
+.indice li:first-child img { margin-bottom: 1.125rem; border-radius: 18px; }
+.indice li:first-child b { display: block; font-size: 1.625rem; }
+.catalogos .boton { margin-top: 1.25rem; background: none; color: #fff; font-family: inherit; font-size: inherit; }
+@media (hover: hover) {
+  .indice a:hover b { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+  .catalogos .boton--linea:hover { background: #fff; border-color: #fff; color: var(--ciruela); }
+}
 
 /* ---------- Planes ---------- */
 
@@ -274,10 +299,13 @@ h3 { font-size: 1.375rem; line-height: 1.25; letter-spacing: -0.015em; }
 
 /* ---------- Pantallas medianas y chicas ---------- */
 
-@media (max-width: 1020px) {
+@media (max-width: 1060px) {
   .barra__fila { gap: 0.75rem; }
   .menu { gap: 0; }
   .menu a { padding-inline: 0.625rem; }
+}
+
+@media (max-width: 1020px) {
   .hechos { grid-template-columns: 1fr; gap: 0.625rem; margin-top: 2.25rem; }
   .hechos li { max-width: none; }
   .hechos b { display: inline; }
@@ -288,11 +316,13 @@ h3 { font-size: 1.375rem; line-height: 1.25; letter-spacing: -0.015em; }
   .plan--fuerte { order: -1; }
   .plan__para { min-height: 0; }
   .pasos { grid-template-columns: repeat(2, 1fr); }
-  .preguntas__fila, .cierre__fila { grid-template-columns: minmax(0, 1fr); }
+  .preguntas__fila, .cierre__fila, .catalogos__fila { grid-template-columns: minmax(0, 1fr); }
+  .catalogos__texto { position: static; }
 }
 
-/* Con cinco opciones, el menú ya no cabe junto al logo en tabletas chicas. */
-@media (max-width: 900px) { .menu a:last-child { display: none; } }
+/* Con seis opciones, el menú ya no cabe junto al logo en tabletas chicas: salen Preguntas y luego Ejemplos. */
+@media (max-width: 940px) { .menu a:last-child { display: none; } }
+@media (max-width: 840px) { .menu a:first-child { display: none; } }
 
 @media (max-width: 760px) {
   :root { --alto-barra: 64px; }
@@ -322,7 +352,10 @@ h3 { font-size: 1.375rem; line-height: 1.25; letter-spacing: -0.015em; }
   .invitacion__fila { grid-template-columns: minmax(0, 1fr); }
   .pasos { grid-template-columns: 1fr; gap: 1.5rem; }
   .galeria { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
-  .propuestas .boton { width: 100%; }
+  .propuestas .boton, .catalogos .boton { width: 100%; }
+  .indice a { grid-template-columns: 7.5rem minmax(0, 1fr); column-gap: 1rem; }
+  .indice b { font-size: 1.125rem; }
+  .indice li:first-child b { font-size: 1.375rem; }
   .pasos li { display: grid; grid-template-columns: 46px 1fr; column-gap: 1.125rem; }
   .pasos li::before { grid-row: 1 / 3; margin: 0; }
   .lista p { padding-right: 0; }

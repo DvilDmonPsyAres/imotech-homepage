@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Propuesta de página web para Fabricaciones Mecánicas ARO | IMO Technologics</title>
+<meta name="theme-color" content="#e6edee">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2317324a'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23fff' stroke-width='3'/%3E%3Cpath d='M16 2v28M2 16h28' stroke='%23ff7b66' stroke-width='1.500'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Share+Tech&family=Radio+Canada:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="estilos.css">
+<meta name="robots" content="noindex">
+<meta name="description" content="Diseño de muestra creado por IMO Technologics. No es la página oficial de Fabricaciones Mecánicas ARO.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Propuesta de página web para Fabricaciones Mecánicas ARO">
+<meta property="og:description" content="Diseño de muestra creado por IMO Technologics. No es la página oficial de Fabricaciones Mecánicas ARO.">
+<meta property="og:url" content="https://imotechnologics.com/ejemplos/fabricaciones-mecanicas-aro/">
+<meta property="og:image" content="https://imotechnologics.com/ejemplos/fabricaciones-mecanicas-aro/vista.jpg">
+<link rel="stylesheet" href="../aviso.css">
+</head>
+<body>
+<div class="imo-aviso" role="note" data-imo-cliente="Fabricaciones Mecánicas ARO" data-imo-whatsapp="528180867859">
+  <p><b>Propuesta de diseño para Fabricaciones Mecánicas ARO.</b> No es su página oficial.</p>
+  <a href="../../#propuestas">Ver más de IMO Technologics</a>
+</div>
+
+<main class="lamina" id="inicio">
+  <header class="cabecera">
+    <a class="marca" href="#inicio" data-dato="nombre">Fabricaciones Mecánicas ARO</a>
+    <nav aria-label="Principal">
+      <a href="#cotizar">Qué enviar</a>
+      <a href="#ubicacion">Ubicación</a>
+    </nav>
+  </header>
+
+  <section class="portada">
+    <figure class="plano">
+      <div id="plano"></div>
+      <figcaption id="nota" aria-live="polite"></figcaption>
+    </figure>
+    <div class="lado">
+      <h1>Tu pieza, del plano al taller</h1>
+      <p>Maquinamos piezas en Saltillo. Elige qué necesitas y mira cómo cambia el plano.</p>
+      <fieldset>
+        <legend>¿Qué hay que hacer?</legend>
+        <div id="trabajos"></div>
+      </fieldset>
+      <a class="boton" data-whatsapp href="#ubicacion"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>Pedir cotización</a>
+    </div>
+  </section>
+
+  <section class="cotizar" id="cotizar">
+    <div class="intro">
+      <h2>Llena el cuadro y cotizamos</h2>
+      <p>Todo plano lleva un cuadro de datos en la esquina. Este es el tuyo: al tocar el botón se abre WhatsApp con los mismos renglones para completar.</p>
+      <p class="aviso" id="aviso-ejemplo" hidden>Demostración: los tipos de trabajo, el dibujo y el horario son de ejemplo.</p>
+    </div>
+    <div class="cuadro">
+      <dl id="cuadro"></dl>
+      <a class="boton" data-whatsapp href="#ubicacion"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>Pedir cotización</a>
+    </div>
+  </section>
+
+  <section class="dudas" id="dudas">
+    <h2>Si algo te falta</h2>
+    <dl>
+      <div><dt>No tengo plano</dt><dd>Escribe si tienes una muestra o la pieza dañada, y manda fotos en el mismo chat.</dd></div>
+      <div><dt>No sé qué material es</dt><dd>Cuéntanos en qué máquina va y qué hace la pieza.</dd></div>
+      <div><dt>Me urge</dt><dd>Pon la fecha en que la necesitas. Te respondemos si es posible.</dd></div>
+    </dl>
+  </section>
+
+  <section class="donde" id="ubicacion">
+    <div>
+      <h2>Dónde estamos</h2>
+      <address><strong data-dato="direccion"></strong><span data-dato="zona"></span></address>
+      <a class="enlace" id="mapa" href="#ubicacion">Cómo llegar en Google Maps</a>
+    </div>
+    <div>
+      <h2>Horario de ejemplo</h2>
+      <dl id="horario"></dl>
+    </div>
+    <div>
+      <h2>Correo</h2>
+      <a class="enlace" id="correo" href="#ubicacion"></a>
+    </div>
+  </section>
+
+  <footer class="pie"><strong data-dato="nombre">Fabricaciones Mecánicas ARO</strong><span id="pie-demo" hidden>Demostración creada por imotechnologics</span></footer>
+</main>
+
+<div class="fija" id="fija" hidden><a class="boton" data-whatsapp href="#ubicacion"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>Pedir cotización</a></div>
+
+<svg width="0" height="0" class="iconos" aria-hidden="true">
+  <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.600 15L2 22l5.100-1.300A10 10 0 1 0 12 2zm0 18.200c-1.500 0-3-.4-4.200-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-1.500-.7-2.400-1.300-3.400-3-.3-.4.3-.4.7-1.300.1-.2 0-.3 0-.4l-.8-1.900c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.200s1 2.500 1.100 2.700c.1.2 1.900 2.900 4.600 4.100 1.700.7 2.400.8 3.200.7.500-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.2-1.200-.1-.1-.3-.2-.5-.3z"/></symbol>
+</svg>
+<noscript><p class="sin-js">Activa JavaScript en tu navegador para abrir WhatsApp desde esta página.</p></noscript>
+<script src="datos.js"></script>
+<script src="dibujos.js"></script>
+<script src="pagina.js"></script>
+<script src="../aviso.js"></script>
+</body>
+</html>

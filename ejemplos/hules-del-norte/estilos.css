@@ -1,0 +1,85 @@
+/* Hule negro sobre amarillo: la pieza elegida manda, el resto calla. */
+:root {
+  --fondo: #ffc61a;
+  --hule: #1c1a1d;
+  --rojo: #d63a1e;
+  --claro: #fff6da;
+  --letra: "M PLUS Rounded 1c", system-ui, sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--fondo); color: var(--hule); font: 500 1.0625rem/1.5 var(--letra); }
+h1, h2, h3, p, dl, dd, ul, ol, fieldset { margin: 0; padding: 0; border: 0; }
+h1, h2, h3 { line-height: 1.04; text-wrap: balance; }
+h1 { font-size: clamp(2.500rem, 4.300vw, 3.750rem); font-weight: 900; letter-spacing: -.03em; }
+h2 { font-size: clamp(1.750rem, 3vw, 2.500rem); font-weight: 900; letter-spacing: -.02em; }
+h3 { font-size: 1.250rem; font-weight: 800; }
+ul { list-style: none; }
+p { text-wrap: pretty; }
+a { color: inherit; text-underline-offset: 5px; }
+strong { font-weight: 800; }
+:focus-visible { outline: 4px solid var(--hule); outline-offset: 3px; border-radius: 12px; }
+.iconos, .oculto { position: absolute; }
+.oculto { width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+.cabecera, .portada, .pedir, .donde, .pie { padding-inline: max(20px, calc((100vw - 1200px) / 2)); }
+.cabecera { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 8px; }
+.marca { display: flex; align-items: center; min-height: 48px; font-size: 1.375rem; font-weight: 900; text-decoration: none; }
+nav { display: flex; gap: 22px; }
+nav a { display: flex; align-items: center; min-height: 48px; font-weight: 800; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+
+.portada { display: grid; grid-template-columns: 1fr minmax(0, 430px) 1fr; gap: 8px clamp(16px, 3vw, 44px); align-items: center; padding-bottom: 26px; }
+.texto { display: grid; gap: 16px; }
+.pieza { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: pointer; }
+.pieza svg { display: block; width: 100%; height: auto; max-height: min(430px, 56svh); transform-origin: 50% 90%; }
+.numeros text { font-family: var(--letra); }
+.medir { display: grid; justify-items: start; gap: 10px; }
+.medir ol { display: grid; gap: 8px; margin-bottom: 8px; list-style: none; counter-reset: m; }
+.medir li { display: flex; align-items: center; gap: 12px; font-weight: 800; counter-increment: m; }
+.medir li::before { content: counter(m); flex: none; display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--rojo); color: #fff; font-weight: 900; }
+.formas { grid-column: 1 / -1; min-width: 0; }
+#formas { display: grid; grid-template-columns: repeat(8, 1fr); gap: 8px; }
+#formas label { position: relative; display: grid; justify-items: center; gap: 2px; padding: 8px 4px 10px; border-radius: 22px; font-weight: 800; cursor: pointer; }
+#formas svg { width: 66px; height: 66px; }
+#formas input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+#formas label:hover { background: #ffd658; }
+#formas label:has(:checked) { --fondo: var(--claro); background: var(--claro); }
+#formas label:has(:focus-visible) { outline: 4px solid var(--hule); }
+
+.boton { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; padding: 10px 26px; border-radius: 28px; background: var(--hule); color: #fff; font-weight: 800; text-decoration: none; }
+.boton:hover { background: #3a363c; }
+.boton svg { flex: none; width: 24px; height: 24px; fill: currentColor; }
+
+.pedir { padding-block: clamp(48px, 7vw, 88px); background: var(--hule); color: #fff; }
+.pedir ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(24px, 4vw, 56px); margin-top: 32px; }
+.pedir h2 { color: var(--fondo); }
+.pedir li { display: grid; gap: 8px; align-content: start; }
+.aviso { max-width: 72ch; margin-top: 36px; color: #d5d0d7; }
+.pedir :focus-visible { outline-color: var(--fondo); }
+
+.donde { display: grid; grid-template-columns: 1.300fr 1fr; gap: clamp(32px, 6vw, 96px); padding-block: clamp(48px, 7vw, 88px); }
+.donde h2 { margin-bottom: 14px; }
+address { display: grid; font-size: 1.250rem; font-style: normal; }
+.acciones { display: flex; flex-wrap: wrap; gap: 4px 28px; margin-top: 12px; }
+.acciones a { display: inline-flex; align-items: center; gap: .3em; min-height: 48px; font-weight: 800; }
+#horario div { display: flex; justify-content: space-between; gap: 16px; padding: 9px 0; border-bottom: 3px solid var(--hule); font-weight: 800; }
+#horario dd { font-variant-numeric: tabular-nums; }
+.fuente { margin-top: 12px; }
+.pie { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 24px; padding-block: 22px; background: var(--claro); }
+.fija { display: none; }
+.sin-js { padding: 16px; background: var(--hule); color: #fff; }
+
+@media (max-width: 900px) {
+  nav a:first-child { display: none; }
+  .portada { grid-template-columns: 1fr; gap: 14px; }
+  .pieza svg { max-height: 300px; }
+  .formas { grid-row: 2; }
+  #formas { grid-template-columns: repeat(4, 1fr); gap: 2px; }
+  #formas svg { width: 46px; height: 46px; }
+  #formas label { padding: 6px 0 8px; font-size: 1rem; letter-spacing: -.03em; }
+  .medir .boton { width: 100%; }
+  .pedir ul, .donde { grid-template-columns: 1fr; }
+  .fija:not([hidden]) { position: fixed; inset: auto 0 0; display: grid; padding: 10px 14px; background: var(--claro); }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

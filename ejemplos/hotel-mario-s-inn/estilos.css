@@ -1,0 +1,89 @@
+:root {
+  --noche: #241a55;
+  --asfalto: #1d1838;
+  --naranja: #f07f3c;
+  --faro: #ffc24a;
+  --lila: #efeaf9;
+  --turquesa: #38c0b6;
+  --texto: "Pathway Extreme", "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--lila); color: var(--asfalto); font: 400 1.06rem/1.55 var(--texto); }
+h1, h2 { font-weight: 900; line-height: 1.02; letter-spacing: -.035em; margin: 0; text-wrap: balance; }
+h2 { font-size: clamp(2rem, 4.3vw, 3.3rem); }
+p, dl, dd { margin: 0; }
+a { color: inherit; text-underline-offset: .2em; }
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 4px solid var(--turquesa); outline-offset: 3px; }
+
+.cabecera { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 10px clamp(20px, 5vw, 72px); background: var(--noche); color: #fff; }
+.cabecera a { display: flex; align-items: center; min-height: 44px; text-decoration: none; font-weight: 700; }
+.cabecera a:hover { text-decoration: underline; }
+.marca { white-space: nowrap; font: 400 1.9rem/1 "Yellowtail", cursive !important; color: var(--faro); }
+.cabecera nav { display: flex; gap: 26px; }
+
+.portada { position: relative; min-height: min(686px, 92vh); background: var(--noche); color: #fff; overflow: hidden; }
+.escena { position: absolute; inset: 0; }
+.escena svg { display: block; width: 100%; height: 100%; }
+.luz { fill: #ffe08a; }
+.apagada { fill: #6d3a5e; }
+.portada-texto { position: relative; width: min(46%, 520px); margin-left: clamp(20px, 5vw, 72px); padding: 26px 0 200px; display: grid; gap: 18px; justify-items: start; }
+h1 { font-size: clamp(2.5rem, 4.6vw, 3.7rem); }
+.origenes { display: flex; flex-wrap: wrap; gap: 10px; }
+.origenes button { min-height: 50px; padding: 8px 18px; border: 3px solid #fff; border-radius: 8px; background: #0b6b4c; color: #fff; font-weight: 700; }
+.origenes button:hover { background: #085a3f; }
+.origenes [aria-pressed="true"] { background: #fff; color: #084a35; }
+.boton { display: inline-flex; align-items: center; gap: 12px; min-height: 56px; padding: 12px 22px; border-radius: 8px; background: var(--faro); color: var(--asfalto); font-weight: 700; line-height: 1.15; text-decoration: none; }
+.boton:hover { background: #ffd47e; }
+.boton svg { width: 26px; height: 26px; fill: currentColor; flex: none; }
+
+.habitaciones { padding: 88px clamp(20px, 5vw, 72px); }
+.titulo { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 10px 32px; margin-bottom: 34px; }
+.cuartos { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(16px, 3vw, 40px); }
+.cuartos button { display: grid; text-align: left; padding: 0 0 14px; border: 0; border-bottom: 8px solid #cfc4ea; background: none; }
+.cuartos svg { width: 100%; height: auto; display: block; margin-bottom: 14px; }
+.cuartos strong { font-size: 1.7rem; font-weight: 900; letter-spacing: -.02em; line-height: 1.2; }
+.cuartos button:hover { border-color: var(--turquesa); }
+.cuartos [aria-pressed="true"] { border-color: var(--naranja); }
+.cuartos [aria-pressed="true"] strong::after { content: " en tu mensaje"; font-size: 1rem; font-weight: 700; letter-spacing: 0; color: #a83e0c; }
+.todas { margin-top: 30px; max-width: 62ch; }
+
+.ruta { background: var(--naranja); color: var(--asfalto); padding: 84px clamp(20px, 5vw, 72px); display: grid; grid-template-columns: 1fr 1.3fr; gap: 32px clamp(28px, 6vw, 90px); }
+.ruta-datos { display: grid; gap: 20px; }
+address { font-style: normal; display: grid; font-size: 1.15rem; }
+.acciones { display: flex; flex-wrap: wrap; gap: 4px 28px; }
+.acciones a { display: inline-flex; align-items: center; gap: .3em; min-height: 44px; font-weight: 700; }
+.ruta dl { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; padding-top: 22px; border-top: 6px dashed var(--asfalto); }
+.ruta dt { font-weight: 700; }
+.ruta dt + dd { font-weight: 900; font-size: clamp(1.5rem, 2.8vw, 2.2rem); line-height: 1.2; letter-spacing: -.03em; }
+
+.dudas { padding: 84px clamp(20px, 5vw, 72px); display: grid; grid-template-columns: 1fr 1.3fr; gap: 28px clamp(28px, 6vw, 90px); }
+.dudas summary { min-height: 48px; padding: 14px 0; font-weight: 700; font-size: 1.15rem; cursor: pointer; }
+.dudas details { border-bottom: 2px solid #b9abdc; }
+.dudas details p { padding-bottom: 20px; }
+
+.junto { white-space: nowrap; }
+.iconos { position: absolute; }
+.pie { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 28px; padding: 28px clamp(20px, 5vw, 72px); background: var(--asfalto); color: #fff; }
+.fija { display: none; }
+.sin-js { padding: 20px; }
+
+@media (max-width: 860px) {
+  .marca { font-size: 1.5rem !important; }
+  .cabecera nav { gap: 14px; }
+  .portada { min-height: 0; }
+  .portada-texto { width: auto; margin: 0; padding: 26px 20px 18px; gap: 16px; }
+  h1 { font-size: clamp(2.2rem, 10vw, 3.4rem); }
+  .escena { position: relative; height: 385px; overflow: hidden; }
+  .escena svg { position: absolute; left: -434px; bottom: -46px; width: 840px; height: 525px; }
+  .portada { display: flex; flex-direction: column-reverse; }
+  .habitaciones, .ruta, .dudas { padding-block: 60px; }
+  .cuartos, .ruta, .dudas { grid-template-columns: 1fr; }
+  .fija:not([hidden]) { display: block; position: fixed; inset: auto 0 0; padding: 10px 14px; background: var(--noche); z-index: 5; }
+  .fija .boton { width: 100%; justify-content: center; }
+  .pie { padding-bottom: 104px; }
+}
+@media (max-width: 380px) { .cabecera { padding-inline: 14px; } .cabecera nav { font-size: 1rem; } }
+@media (min-width: 500px) and (max-width: 860px) { .escena svg { left: calc(50% - 616px); } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }

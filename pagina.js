@@ -132,35 +132,42 @@
   /* ---------- Propuestas publicadas ---------- */
 
   const AL_INICIO = 6; // las más recientes; el resto aparece con el botón
-  const galeria = $("#galeria");
-  const verTodas = $("#ver-todas");
 
-  function pintarPropuestas(lista) {
-    galeria.append(...lista.map((p) => {
-      const li = document.createElement("li");
-      const a = document.createElement("a");
-      a.href = `ejemplos/${p.id}/`;
-      const foto = document.createElement("img");
-      Object.assign(foto, { src: p.imagen, width: 1200, height: 750, loading: "lazy", alt: "" });
-      const nombre = document.createElement("b");
-      nombre.textContent = p.cliente;
-      const giro = document.createElement("span");
-      giro.textContent = p.giro;
-      a.append(foto, nombre, giro);
-      li.append(a);
-      return li;
-    }));
+  function tarjeta(p) {
+    const li = document.createElement("li");
+    const a = document.createElement("a");
+    a.href = `ejemplos/${p.id}/`;
+    const foto = document.createElement("img");
+    Object.assign(foto, { loading: "lazy", width: 1200, height: 750, alt: "", src: p.imagen });
+    const nombre = document.createElement("b");
+    nombre.textContent = p.cliente;
+    const giro = document.createElement("span");
+    giro.textContent = p.giro;
+    a.append(foto, nombre, giro);
+    li.append(a);
+    return li;
   }
 
-  pintarPropuestas(PROPUESTAS.slice(0, AL_INICIO));
-  verTodas.hidden = PROPUESTAS.length <= AL_INICIO;
-  verTodas.textContent = `Ver las ${PROPUESTAS.length} propuestas`;
-  verTodas.addEventListener("click", () => {
-    pintarPropuestas(PROPUESTAS.slice(AL_INICIO));
-    verTodas.hidden = true;
-    $("a", galeria.children[AL_INICIO]).focus();
-  });
-  if (!PROPUESTAS.length) $$('#propuestas, [href="#propuestas"]').forEach((el) => { el.hidden = true; });
+  // Llena una sección con su lista. Si está vacía, esconde la sección y su enlace del menú.
+  function mostrarLista(id, lista, verTodas) {
+    const seccion = $(`#${id}`);
+    const ul = $("ul", seccion);
+    const boton = $("button", seccion);
+    ul.append(...lista.slice(0, AL_INICIO).map(tarjeta));
+    boton.hidden = lista.length <= AL_INICIO;
+    boton.textContent = verTodas;
+    boton.addEventListener("click", () => {
+      ul.append(...lista.slice(AL_INICIO).map(tarjeta));
+      boton.hidden = true;
+      $("a", ul.children[AL_INICIO]).focus();
+    });
+    if (!lista.length) $$(`#${id}, [href="#${id}"]`).forEach((el) => { el.hidden = true; });
+  }
+
+  const catalogos = PROPUESTAS.filter((p) => p.tipo === "catalogo");
+  const paginas = PROPUESTAS.filter((p) => p.tipo !== "catalogo");
+  mostrarLista("propuestas", paginas, `Ver las ${paginas.length} propuestas`);
+  mostrarLista("catalogos", catalogos, `Ver los ${catalogos.length} catálogos`);
 
   /* ---------- Mensaje final ---------- */
 

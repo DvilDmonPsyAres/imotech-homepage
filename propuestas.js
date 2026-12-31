@@ -1,6 +1,136 @@
 // Páginas creadas con el skill propuesta-web. La escribe publicar.py: no la edites a mano.
 const PROPUESTAS = [
   {
+    "id": "hotel-colonial-san-miguel",
+    "cliente": "Hotel Colonial San Miguel",
+    "giro": "Hotel en Saltillo",
+    "imagen": "img/propuestas/hotel-colonial-san-miguel.webp"
+  },
+  {
+    "id": "instituto-vista-hermosa-de-saltillo",
+    "cliente": "Instituto Vista Hermosa de Saltillo",
+    "giro": "Escuela en Saltillo",
+    "imagen": "img/propuestas/instituto-vista-hermosa-de-saltillo.webp"
+  },
+  {
+    "id": "aluminios-de-precision",
+    "cliente": "Aluminios de Precisión",
+    "giro": "Piezas maquinadas en Ramos Arizpe",
+    "imagen": "img/propuestas/aluminios-de-precision.webp"
+  },
+  {
+    "id": "hotel-hacienda-los-portales",
+    "cliente": "Hotel Hacienda Los Portales",
+    "giro": "Hotel en Parras",
+    "imagen": "img/propuestas/hotel-hacienda-los-portales.webp"
+  },
+  {
+    "id": "instituto-bilingue-capellania",
+    "cliente": "Instituto Bilingüe Capellanía",
+    "giro": "Escuela en Ramos Arizpe",
+    "imagen": "img/propuestas/instituto-bilingue-capellania.webp"
+  },
+  {
+    "id": "hules-del-norte",
+    "cliente": "Hules del Norte",
+    "giro": "Piezas de hule en Saltillo",
+    "imagen": "img/propuestas/hules-del-norte.webp"
+  },
+  {
+    "id": "hotel-mario-s-inn",
+    "cliente": "Hotel Mario's Inn",
+    "giro": "Hotel en Ramos Arizpe",
+    "imagen": "img/propuestas/hotel-mario-s-inn.webp"
+  },
+  {
+    "id": "jardin-de-ninos-toddlers",
+    "cliente": "Jardín de Niños Toddlers",
+    "giro": "Maternal y preescolar en Saltillo",
+    "imagen": "img/propuestas/jardin-de-ninos-toddlers.webp"
+  },
+  {
+    "id": "electronica-ecg",
+    "cliente": "Electrónica ECG",
+    "giro": "Electrónica industrial en Saltillo",
+    "imagen": "img/propuestas/electronica-ecg.webp"
+  },
+  {
+    "id": "fabricaciones-mecanicas-aro",
+    "cliente": "Fabricaciones Mecánicas ARO",
+    "giro": "Maquinado de piezas en Saltillo",
+    "imagen": "img/propuestas/fabricaciones-mecanicas-aro.webp"
+  },
+  {
+    "id": "elegant-eventos",
+    "cliente": "Elegant Eventos",
+    "giro": "Salón de eventos en Juárez",
+    "imagen": "img/propuestas/elegant-eventos.webp",
+    "tipo": "catalogo"
+  },
+  {
+    "id": "clinica-veterinaria-dr-luna",
+    "cliente": "Clínica Veterinaria Dr. Luna",
+    "giro": "Veterinaria en Monterrey",
+    "imagen": "img/propuestas/clinica-veterinaria-dr-luna.webp",
+    "tipo": "catalogo"
+  },
+  {
+    "id": "sandra-bosques-salon-spa",
+    "cliente": "Sandra Bosques Salón & Spa",
+    "giro": "Salón y spa en Apodaca",
+    "imagen": "img/propuestas/sandra-bosques-salon-spa.webp",
+    "tipo": "catalogo"
+  },
+  {
+    "id": "jomasa-climas",
+    "cliente": "Jomasa Climas",
+    "giro": "Aire acondicionado en Escobedo",
+    "imagen": "img/propuestas/jomasa-climas.webp",
+    "tipo": "catalogo"
+  },
+  {
+    "id": "veterinaria-miravalle",
+    "cliente": "Veterinaria Miravalle",
+    "giro": "Veterinaria en Monterrey",
+    "imagen": "img/propuestas/veterinaria-miravalle.webp",
+    "tipo": "catalogo"
+  },
+  {
+    "id": "avril-estetica",
+    "cliente": "AVRIL Estética",
+    "giro": "Estética en Escobedo",
+    "imagen": "img/propuestas/avril-estetica.webp",
+    "tipo": "catalogo"
+  },
+  {
+    "id": "vetpro-veterinaria",
+    "cliente": "VetPro Veterinaria",
+    "giro": "Veterinaria y pensión en Guadalupe",
+    "imagen": "img/propuestas/vetpro-veterinaria.webp",
+    "tipo": "catalogo"
+  },
+  {
+    "id": "herreria-y-soldadura-general-m-m",
+    "cliente": "Herrería y Soldadura General M&M",
+    "giro": "Herrería en Guadalupe",
+    "imagen": "img/propuestas/herreria-y-soldadura-general-m-m.webp",
+    "tipo": "catalogo"
+  },
+  {
+    "id": "spa-es-vital",
+    "cliente": "Spa Es Vital",
+    "giro": "Spa en Apodaca",
+    "imagen": "img/propuestas/spa-es-vital.webp",
+    "tipo": "catalogo"
+  },
+  {
+    "id": "cocinas-y-closets-monterrey",
+    "cliente": "Cocinas y Closets Monterrey",
+    "giro": "Cocinas y clósets en Monterrey",
+    "imagen": "img/propuestas/cocinas-y-closets-monterrey.webp",
+    "tipo": "catalogo"
+  },
+  {
     "id": "centro-de-rehabilitacion-rodriguez",
     "cliente": "Centro de Rehabilitación Rodríguez",
     "giro": "Rehabilitación física en Apodaca",

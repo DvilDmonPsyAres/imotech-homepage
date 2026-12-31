@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es" data-plan="premium">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Propuesta de página web para Banquetes El Nogal | IMO Technologics</title>
+<script>document.documentElement.classList.add(new URLSearchParams(location.search).get("modo") === "sin3d" || !window.WebGL2RenderingContext ? "sin3d" : "con3d")</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rethink+Sans:wght@400;600;700&family=Young+Serif&display=swap">
+<link rel="stylesheet" href="estilos.css">
+<meta name="robots" content="noindex">
+<meta name="description" content="Diseño de muestra creado por IMO Technologics. No es la página oficial de Banquetes El Nogal.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Propuesta de página web para Banquetes El Nogal">
+<meta property="og:description" content="Diseño de muestra creado por IMO Technologics. No es la página oficial de Banquetes El Nogal.">
+<meta property="og:url" content="https://imotechnologics.com/ejemplos/banquetes-el-nogal/premium/">
+<meta property="og:image" content="https://imotechnologics.com/ejemplos/banquetes-el-nogal/premium/vista.jpg">
+<link rel="stylesheet" href="../../aviso.css">
+</head>
+<body>
+<div class="imo-aviso" role="note" data-imo-cliente="Banquetes El Nogal" data-imo-whatsapp="528180867859">
+  <p><b>Propuesta de diseño para Banquetes El Nogal.</b> No es su página oficial.</p>
+  <a href="../../../#propuestas">Ver más de IMO Technologics</a>
+</div>
+<a class="salto" href="#contenido">Ir al contenido</a>
+
+<canvas id="lienzo" aria-hidden="true"></canvas>
+<header class="cabecera"><a class="logo" href="#contenido">Banquetes<br>El Nogal</a><nav aria-label="Secciones"><a href="#comida">Comida</a><a href="#montaje">Montaje</a><a href="#menu">Menú</a><a href="#dia">Agendar</a><a class="fijo" href="tel:+528444398181">844 439 8181</a></nav></header>
+<main id="contenido" class="recorrido">
+  <div class="toque" id="toque-portada" aria-hidden="true"></div><img class="respaldo" src="img/mesa.webp" width="1200" height="1200" alt="Mesa larga de madera de nogal con un sarape como camino, puesta para un banquete" loading="lazy">
+  <nav class="anclas" aria-label="Partes de la mesa">
+    <a class="ancla" data-ancla="[0.37,0.86,-0.42]" href="#comida">Comida</a>
+    <a class="ancla" data-ancla="[0,1.12,-1.97]" href="#montaje">Montaje</a>
+    <a class="ancla" data-ancla="[0,0.86,-4.1]" href="#menu">Tu menú</a>
+  </nav>
+  <section class="estacion portada" data-estacion="portada"><div>
+    <h1>Tu banquete empieza en esta mesa</h1>
+    <p>Banquetes para bodas, XV años y eventos de empresa en Saltillo.</p>
+    <p class="etiqueta" id="t-evento">¿Qué celebras?</p>
+    <div class="fichas" data-eventos role="radiogroup" aria-labelledby="t-evento"></div>
+    <a class="boton" href="#menu">Armar mi banquete</a>
+    <p class="pie-boton">Elige el menú, ve el total y agenda tu degustación.</p>
+  </div></section>
+  <section class="estacion" id="comida" data-estacion="comida"><div>
+    <h2>Un menú pensado para tus invitados</h2>
+    <p>Dinos cuántos son y qué les gusta. Con eso te proponemos entrada, plato fuerte y postre.</p>
+    <ul class="detalle"><li><b>Servicio a la mesa</b>Cada tiempo llega servido al lugar de tus invitados.</li><li><b>Al centro, para compartir</b>Platones y cazuelas en cada mesa.</li></ul>
+  </div></section>
+  <section class="estacion" id="montaje" data-estacion="montaje"><div>
+    <h2>La mesa puesta antes de que lleguen</h2>
+    <p>Loza, copas, servilletas y centros de mesa. Al terminar, también recogemos.</p>
+    <ul class="detalle"><li><b>Colores de tu evento</b>Las flores y las servilletas combinan con lo que celebras.</li><li><b>En tu salón, casa o jardín</b>Llevamos el montaje al lugar que elijas.</li></ul>
+  </div></section>
+</main>
+<div class="taller" data-estacion="mesa">
+  <div class="escenario"><img class="respaldo" src="img/mesa.webp" width="1200" height="1200" alt="Mesa larga de madera de nogal con un sarape como camino, puesta para un banquete" loading="lazy"><div class="toque" aria-hidden="true"></div>
+    <div class="escenario__pie"><div><b data-invitados>80</b><span>invitados</span></div><div aria-live="polite"><b data-total>MX$0</b><span data-persona></span></div></div>
+  </div>
+  <section class="panel" id="menu"><h2>Sirve tu mesa</h2><p>Toca un platillo para ponerlo en la mesa. Precios de ejemplo.</p>
+    <div class="fichas" data-eventos role="radiogroup" aria-label="Tipo de evento"></div>
+    <div class="invitados"><label for="invitados" class="etiqueta">¿Cuántos invitados esperas?</label><br><strong data-invitados>80</strong>
+      <div class="invitados__fila"><button class="redondo" type="button" data-paso="-10" aria-label="10 invitados menos">−</button><input id="invitados" type="range" min="20" max="300" step="10" value="80"><button class="redondo" type="button" data-paso="10" aria-label="10 invitados más">+</button></div></div>
+    <div id="lista-menu"></div><noscript><p>Para ver el menú llama al 844 439 8181.</p></noscript></section>
+  <section class="panel" id="dia"><h2>¿Cuándo vienes a probarlo?</h2><p>Elige un día disponible. Horarios de ejemplo.</p>
+    <div class="mes"><button class="redondo" type="button" id="antes" aria-label="Mes anterior">‹</button><b id="mes" aria-live="polite"></b><button class="redondo" type="button" id="despues" aria-label="Mes siguiente">›</button></div>
+    <div id="calendario"></div>
+    <fieldset id="horas"><legend class="etiqueta">Hora</legend><div id="lista-horas"></div></fieldset></section>
+  <section class="panel" id="cita-final"><h2>Tu cita</h2><dl class="resumen"><dt>Degustación</dt><dd id="cita" aria-live="polite"></dd></dl>
+    <ul class="cuenta" id="cuenta"></ul><p class="total"><span>Total estimado</span><b data-total>MX$0</b></p>
+    <label class="campo">Tu nombre<input id="nombre" autocomplete="name" maxlength="60"></label>
+    <a class="boton" id="enviar" href="#dia">Elegir día</a><p class="pie-boton">La cita queda lista cuando El Nogal te la confirma por WhatsApp.</p></section>
+</div>
+<section class="contacto" id="contacto">
+  <div class="contacto__fila">
+    <div><h2>Aquí te esperamos</h2><p>Llámanos, escríbenos o visítanos en El Rosario, Saltillo.</p></div>
+    <dl>
+      <div><dt>Teléfono</dt><dd><a href="tel:+528444398181">844 439 8181</a></dd></div>
+      <div><dt>Correo</dt><dd><a href="mailto:banqueteselnogal@yahoo.com.mx">banqueteselnogal@yahoo.com.mx</a></dd></div>
+      <div><dt>Dirección</dt><dd>Blvd. Eulalio Gutiérrez Treviño 1695, El Rosario, 25297 Saltillo, Coahuila<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Boulevard%20Eulalio%20Guti%C3%A9rrez%20Trevi%C3%B1o%201695%2C%20El%20Rosario%2C%2025297%20Saltillo" target="_blank" rel="noopener">Cómo llegar</a></dd></div>
+      <div><dt>Horario de atención</dt><dd>Lunes a viernes, 9:00 a. m. a 6:00 p. m. (de ejemplo)</dd></div>
+    </dl>
+  </div>
+  <p class="ejemplo">Platillos, servicios, precios y horarios de ejemplo. La mesa es una ilustración.</p>
+</section>
+<div class="barra"><div><b data-total>MX$0</b><small data-persona></small></div><a href="#dia">Elegir día</a></div>
+<script src="datos.js"></script>
+<script src="pagina.js"></script>
+<script src="motor.js"></script>
+<script src="escena.js"></script>
+<script src="../../aviso.js"></script>
+</body>
+</html>
